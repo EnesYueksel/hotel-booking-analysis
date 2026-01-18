@@ -2,7 +2,7 @@
 
 An end-to-end data analysis project identifying the root causes of booking cancellations (~37%) and providing actionable strategies to secure revenue.
 
-*View the interactive Dashboard [here](<FÜGE HIER DEINEN LOOKER STUDIO LINK EIN>)*
+*View the interactive Dashboard [here](https://lookerstudio.google.com/s/kRU8atld5C0)*
 
 ---
 
@@ -48,5 +48,6 @@ Based on the analysis, I proposed two strategic actions:
 *   `assets/`: Screenshots and supplementary images.
 
 ---
+
 
 *Data Source: [Hotel Booking Demand on Kaggle](https://www.kaggle.com/datasets/jessemostipak/hotel-booking-demand*
